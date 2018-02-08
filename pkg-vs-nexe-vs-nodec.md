@@ -1,7 +1,7 @@
 [**`nodec`**](https://github.com/pmq20/node-packer)
 
 - Package Size: 41.82 MB
-- Build Time: ~40 sec
+- Build Time: ~2 min
 - Build Size: `4304518139 bytes` (43.6 MB)
 - Average Response Time: `3 ms` (best out of 5)
 
